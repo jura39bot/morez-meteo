@@ -1,14 +1,14 @@
 {
-  "fetched_date": "2026-12-06",
+  "fetched_date": "2026-12-07",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-06",
+  "end_date": "2026-12-07",
   "source": "open-meteo archive (ERA5/IFS) — même fenêtre et même source pour toutes les villes, Morez inclus",
   "data": {
     "Brest": 1228.3,
-    "Cherbourg": 866.1,
+    "Cherbourg": 866.2,
     "Rennes": 746.6,
     "Nantes": 853.2,
-    "Rouen": 793.3,
+    "Rouen": 793.5,
     "Lille": 666.3,
     "Grenoble": 1352.7,
     "Chambéry": 1381.0,

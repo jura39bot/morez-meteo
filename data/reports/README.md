@@ -1,6 +1,6 @@
 # 🌧️ Précipitations — Morez, Jura (39)
 
-> Données Open-Meteo · Mise à jour : 2026-12-06
+> Données Open-Meteo · Mise à jour : 2026-12-07
 
 ## 📅 Bilan annuel
 
@@ -13,7 +13,7 @@
 
 | Indicateur | Valeur |
 |-----------|--------|
-| Cumul au 06/12/2026 | **1344.2 mm** |
+| Cumul au 07/12/2026 | **1344.2 mm** |
 | Nov+Déc moyens (2019-2025) | 337.0 mm |
 | **Projection fin 2026** | **~1681.2 mm** |
 | Moyenne annuelle historique | 1663.2 mm |
@@ -23,7 +23,7 @@
 
 ## 🏆 Top 10 villes les plus pluvieuses — France métropolitaine (2026)
 
-> Période : 01/01/2026 → 2026/12/06 · 26 villes comparées
+> Période : 01/01/2026 → 2026/12/07 · 26 villes comparées
 
 | # | Ville | Total (mm) |
 |---|-------|-----------|
@@ -87,13 +87,12 @@
 | Septembre 2026 | 19.6 | 5 | 30 |
 | Octobre 2026 | 171.8 | 20 | 31 |
 | Novembre 2026 | 266.3 | 22 | 30 |
-| Décembre 2026 | 0.0 | 0 | 6 |
+| Décembre 2026 | 0.0 | 0 | 7 |
 
 ## 📊 Bilan hebdomadaire (12 dernières semaines)
 
 | Semaine | Période | Total (mm) |
 |---------|---------|-----------|
-| 2026-W38 | 14/09 → 20/09/2026 | 2.0 |
 | 2026-W39 | 21/09 → 27/09/2026 | 0.0 |
 | 2026-W40 | 28/09 → 04/10/2026 | 8.6 |
 | 2026-W41 | 05/10 → 11/10/2026 | 46.9 |
@@ -105,12 +104,12 @@
 | 2026-W47 | 16/11 → 22/11/2026 | 173.4 |
 | 2026-W48 | 23/11 → 29/11/2026 | 41.2 |
 | 2026-W49 | 30/11 → 06/12/2026 | 0.0 |
+| 2026-W50 | 07/12 → 13/12/2026 | 0.0 |
 
 ## 🗓️ Détail — 30 derniers jours
 
 | Date | Précipitations (mm) |
 |------|---------------------|
-| 2026-11-07 | 🌦️ 2.4 |
 | 2026-11-08 | 🌦️ 0.4 |
 | 2026-11-09 | 🌦️ 0.3 |
 | 2026-11-10 | 🌧️ 8.4 |
@@ -140,13 +139,14 @@
 | 2026-12-04 | ☀️ 0.0 |
 | 2026-12-05 | ☀️ 0.0 |
 | 2026-12-06 | ☀️ 0.0 |
+| 2026-12-07 | ☀️ 0.0 |
 
 ## 📌 Résumé
 
 - **Cette semaine** : 0.0 mm
 - **Ce mois** : 0.0 mm
 - **Total depuis le 01/01/2026** : 1344.2 mm
-- **Nombre de jours mesurés** : 705
+- **Nombre de jours mesurés** : 706
 
 ---
 *Source : [Open-Meteo](https://open-meteo.com/) · [Archive API](https://archive-api.open-meteo.com/)*
