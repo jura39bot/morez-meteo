@@ -14,12 +14,12 @@
 | Indicateur | Valeur |
 |-----------|--------|
 | Cumul au 10/12/2026 | **1386.4 mm** |
-| Nov+Déc moyens (2019-2025) | 337.0 mm |
-| **Projection fin 2026** | **~1723.4 mm** |
+| Reste à venir, moy. 2019-2025 (jours/mois restants) | 3.9 mm |
+| **Projection fin 2026** | **~1390.3 mm** |
 | Moyenne annuelle historique | 1663.2 mm |
-| Écart à la moyenne | **+3.6 %** |
+| Écart à la moyenne | **-16.4 %** |
 
-> Projection = cumul actuel + moyenne des cumuls novembre+décembre des années précédentes.
+> Projection = cumul actuel + moyennes des mois restants (fraction restante du mois courant incluse).
 
 ## 🏆 Top 10 villes les plus pluvieuses — France métropolitaine (2026)
 

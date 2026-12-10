@@ -3,6 +3,7 @@ Classement pluviométrique des villes françaises vs Morez.
 Données Open-Meteo — mise en cache hebdomadaire pour ne pas surcharger l'API.
 """
 
+import calendar
 import json
 import logging
 import time
@@ -137,20 +138,26 @@ def build_ranking(
     }
 
 
+HISTORY_VERSION = 2
+
+
 def fetch_history(lat: float, lon: float, cache_dir: Path, first_year: int = 2019) -> dict:
-    """Totaux annuels des annees revolues + cumul nov+dec (cache permanent)."""
+    """Totaux annuels des annees revolues + moyennes mensuelles (cache permanent)."""
     cache_dir.mkdir(parents=True, exist_ok=True)
     path = cache_dir / HISTORY_CACHE
     last_full = date.today().year - 1
     if path.exists():
         try:
             c = json.loads(path.read_text())
-            if c.get("last_full_year") == last_full and c.get("first_year") == first_year:
+            if (c.get("version") == HISTORY_VERSION
+                    and c.get("last_full_year") == last_full
+                    and c.get("first_year") == first_year
+                    and c.get("monthly_avg")):
                 return c
         except Exception:
             pass
 
-    years, novdec = {}, {}
+    years, novdec, month_sums = {}, {}, {}
     for y in range(first_year, last_full + 1):
         log.info(f"Historique {y}...")
         try:
@@ -160,30 +167,50 @@ def fetch_history(lat: float, lon: float, cache_dir: Path, first_year: int = 201
             continue
         years[str(y)] = round(sum(x or 0 for x in v), 1)
         novdec[str(y)] = round(sum((x or 0) for d, x in zip(t, v) if d[5:7] in ("11", "12")), 1)
+        for d, x in zip(t, v):
+            m = int(d[5:7])
+            month_sums.setdefault(m, []).append(x or 0)
         time.sleep(0.3)
 
+    monthly_avg = {str(m): round(sum(vals) / len(vals), 1) for m, vals in month_sums.items() if vals}
     payload = {
+        "version": HISTORY_VERSION,
         "first_year": first_year,
         "last_full_year": last_full,
         "years": years,
         "nov_dec": novdec,
+        "monthly_avg": monthly_avg,
     }
     path.write_text(json.dumps(payload, indent=2, ensure_ascii=False))
     return payload
 
 
-def project_year(ytd: float, history: dict) -> dict:
-    """Projection de fin d'annee = cumul + moyenne nov/dec des annees passees."""
-    nd = [v for v in history.get("nov_dec", {}).values() if v]
+def project_year(ytd: float, history: dict, today: date | None = None) -> dict:
+    """Projection de fin d'annee = cumul + moyennes des mois restants.
+
+    Ne compte que ce qui reste reellement a venir : la fraction restante du mois
+    courant + les mois suivants. (Ajouter nov+dec en entier a un cumul qui inclut
+    deja novembre surestimait la projection de ~150 mm des le mois de decembre.)
+    """
+    today = today or date.today()
     vals = [v for v in history.get("years", {}).values() if v]
-    avg_nd = sum(nd) / len(nd) if nd else 0.0
     avg_year = sum(vals) / len(vals) if vals else 0.0
-    proj = ytd + avg_nd
+    monthly = history.get("monthly_avg") or {}
+    m = today.month
+    dim = calendar.monthrange(today.year, m)[1]
+    remaining = 0.0
+    if monthly:
+        remaining += float(monthly.get(str(m), 0.0)) * (dim - today.day) / dim
+        for k in range(m + 1, 13):
+            remaining += float(monthly.get(str(k), 0.0))
+    proj = ytd + remaining
     delta = round((proj - avg_year) / avg_year * 100, 1) if avg_year else 0.0
     return {
         "projection": round(proj, 1),
         "avg_year": round(avg_year, 1),
-        "avg_nov_dec": round(avg_nd, 1),
+        "remaining_avg": round(remaining, 1),
+        "avg_nov_dec": round(sum(v for v in history.get("nov_dec", {}).values() if v) /
+                             max(1, len([v for v in history.get("nov_dec", {}).values() if v])), 1),
         "delta_pct": delta,
         "years": history.get("years", {}),
     }

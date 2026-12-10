@@ -144,12 +144,12 @@ def generate_markdown(
             f"| Indicateur | Valeur |",
             f"|-----------|--------|",
             f"| Cumul au {today.strftime('%d/%m/%Y')} | **{cumul:.1f} mm** |",
-            f"| Nov+Déc moyens ({projection['years'] and min(projection['years'])}-{max(projection['years'])}) | {projection['avg_nov_dec']:.1f} mm |",
+            f"| Reste à venir, moy. {min(projection['years'])}-{max(projection['years'])} (jours/mois restants) | {projection.get('remaining_avg', 0):.1f} mm |",
             f"| **Projection fin {cur}** | **~{projection['projection']:.1f} mm** |",
             f"| Moyenne annuelle historique | {projection['avg_year']:.1f} mm |",
             f"| Écart à la moyenne | **{projection['delta_pct']:+.1f} %** |",
             "",
-            f"> Projection = cumul actuel + moyenne des cumuls novembre+décembre des années précédentes.",
+            f"> Projection = cumul actuel + moyennes des mois restants (fraction restante du mois courant incluse).",
             "",
         ]
 
