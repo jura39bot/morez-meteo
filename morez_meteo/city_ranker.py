@@ -138,7 +138,7 @@ def build_ranking(
     }
 
 
-HISTORY_VERSION = 2
+HISTORY_VERSION = 3
 
 
 def fetch_history(lat: float, lon: float, cache_dir: Path, first_year: int = 2019) -> dict:
@@ -167,9 +167,12 @@ def fetch_history(lat: float, lon: float, cache_dir: Path, first_year: int = 201
             continue
         years[str(y)] = round(sum(x or 0 for x in v), 1)
         novdec[str(y)] = round(sum((x or 0) for d, x in zip(t, v) if d[5:7] in ("11", "12")), 1)
+        month_tot = {}
         for d, x in zip(t, v):
             m = int(d[5:7])
-            month_sums.setdefault(m, []).append(x or 0)
+            month_tot[m] = month_tot.get(m, 0.0) + (x or 0)
+        for m, tot in month_tot.items():
+            month_sums.setdefault(m, []).append(tot)
         time.sleep(0.3)
 
     monthly_avg = {str(m): round(sum(vals) / len(vals), 1) for m, vals in month_sums.items() if vals}

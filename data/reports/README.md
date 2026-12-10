@@ -14,10 +14,10 @@
 | Indicateur | Valeur |
 |-----------|--------|
 | Cumul au 10/12/2026 | **1386.4 mm** |
-| Reste à venir, moy. 2019-2025 (jours/mois restants) | 3.9 mm |
-| **Projection fin 2026** | **~1390.3 mm** |
+| Reste à venir, moy. 2019-2025 (jours/mois restants) | 122.3 mm |
+| **Projection fin 2026** | **~1508.7 mm** |
 | Moyenne annuelle historique | 1663.2 mm |
-| Écart à la moyenne | **-16.4 %** |
+| Écart à la moyenne | **-9.3 %** |
 
 > Projection = cumul actuel + moyennes des mois restants (fraction restante du mois courant incluse).
 
