@@ -1,42 +1,42 @@
 # 🌧️ Précipitations — Morez, Jura (39)
 
-> Données Open-Meteo · Mise à jour : 2026-12-22
+> Données Open-Meteo · Mise à jour : 2026-12-23
 
 ## 📅 Bilan annuel
 
 | Année | Total (mm) |
 |-------|-----------|
 | 2025 | **1566.3** |
-| 2026 | **1463.5** |
+| 2026 | **1461.5** |
 
 ### 📈 Projection 2026
 
 | Indicateur | Valeur |
 |-----------|--------|
-| Cumul au 22/12/2026 | **1463.5 mm** |
-| Reste à venir, moy. 2019-2025 (jours/mois restants) | 52.4 mm |
-| **Projection fin 2026** | **~1515.9 mm** |
+| Cumul au 23/12/2026 | **1461.5 mm** |
+| Reste à venir, moy. 2019-2025 (jours/mois restants) | 46.6 mm |
+| **Projection fin 2026** | **~1508.1 mm** |
 | Moyenne annuelle historique | 1663.2 mm |
-| Écart à la moyenne | **-8.9 %** |
+| Écart à la moyenne | **-9.3 %** |
 
 > Projection = cumul actuel + moyennes des mois restants (fraction restante du mois courant incluse).
 
 ## 🏆 Top 10 villes les plus pluvieuses — France métropolitaine (2026)
 
-> Période : 01/01/2026 → 2026/12/22 · 26 villes comparées
+> Période : 01/01/2026 → 2026/12/23 · 26 villes comparées
 
 | # | Ville | Total (mm) |
 |---|-------|-----------|
-| 1 | Chambéry | 1476.0 |
-| 2 | **Morez ⬅️** | **1470.4** |
-| 3 | Saint-Claude | 1460.5 |
-| 4 | Grenoble | 1446.7 |
-| 5 | Brest | 1318.3 |
-| 6 | Pau | 1227.0 |
-| 7 | Montpellier | 1218.0 |
-| 8 | Lons-le-Saunier | 1143.2 |
-| 9 | Tarbes | 1135.4 |
-| 10 | Aurillac | 1113.1 |
+| 1 | Chambéry | 1475.5 |
+| 2 | **Morez ⬅️** | **1467.5** |
+| 3 | Saint-Claude | 1454.9 |
+| 4 | Grenoble | 1445.4 |
+| 5 | Brest | 1320.0 |
+| 6 | Pau | 1235.5 |
+| 7 | Montpellier | 1218.8 |
+| 8 | Tarbes | 1143.2 |
+| 9 | Lons-le-Saunier | 1139.4 |
+| 10 | Aurillac | 1113.2 |
 
 > ℹ️ Classement calculé sur la **même fenêtre et la même source** (API archive Open-Meteo) pour toutes les villes, Morez inclus.
 > Le **cumul officiel** de Morez est celui du bilan annuel (station locale) ; celui du classement vient de l'archive ERA5/IFS — écart de quelques mm possible.
@@ -87,7 +87,7 @@
 | Septembre 2026 | 19.6 | 5 | 30 |
 | Octobre 2026 | 171.8 | 20 | 31 |
 | Novembre 2026 | 266.3 | 22 | 30 |
-| Décembre 2026 | 119.3 | 10 | 22 |
+| Décembre 2026 | 117.3 | 11 | 23 |
 
 ## 📊 Bilan hebdomadaire (12 dernières semaines)
 
@@ -104,13 +104,12 @@
 | 2026-W49 | 30/11 → 06/12/2026 | 0.0 |
 | 2026-W50 | 07/12 → 13/12/2026 | 68.5 |
 | 2026-W51 | 14/12 → 20/12/2026 | 30.9 |
-| 2026-W52 | 21/12 → 27/12/2026 | 19.9 |
+| 2026-W52 | 21/12 → 27/12/2026 | 17.9 |
 
 ## 🗓️ Détail — 30 derniers jours
 
 | Date | Précipitations (mm) |
 |------|---------------------|
-| 2026-11-23 | 🌧️ 25.4 |
 | 2026-11-24 | 🌦️ 0.4 |
 | 2026-11-25 | 🌧️ 13.9 |
 | 2026-11-26 | 🌦️ 1.3 |
@@ -139,14 +138,15 @@
 | 2026-12-19 | 🌧️ 18.3 |
 | 2026-12-20 | 🌧️ 9.5 |
 | 2026-12-21 | 🌧️ 14.8 |
-| 2026-12-22 | 🌧️ 5.1 |
+| 2026-12-22 | 🌦️ 2.8 |
+| 2026-12-23 | 🌦️ 0.3 |
 
 ## 📌 Résumé
 
-- **Cette semaine** : 19.9 mm
-- **Ce mois** : 119.3 mm
-- **Total depuis le 01/01/2026** : 1463.5 mm
-- **Nombre de jours mesurés** : 721
+- **Cette semaine** : 17.9 mm
+- **Ce mois** : 117.3 mm
+- **Total depuis le 01/01/2026** : 1461.5 mm
+- **Nombre de jours mesurés** : 722
 
 ---
 *Source : [Open-Meteo](https://open-meteo.com/) · [Archive API](https://archive-api.open-meteo.com/)*
