@@ -1,6 +1,6 @@
 # 🌧️ Précipitations — Morez, Jura (39)
 
-> Données Open-Meteo · Mise à jour : 2026-12-25
+> Données Open-Meteo · Mise à jour : 2026-12-26
 
 ## 📅 Bilan annuel
 
@@ -13,17 +13,17 @@
 
 | Indicateur | Valeur |
 |-----------|--------|
-| Cumul au 25/12/2026 | **1463.3 mm** |
-| Reste à venir, moy. 2019-2025 (jours/mois restants) | 35.0 mm |
-| **Projection fin 2026** | **~1498.3 mm** |
+| Cumul au 26/12/2026 | **1463.3 mm** |
+| Reste à venir, moy. 2019-2025 (jours/mois restants) | 29.1 mm |
+| **Projection fin 2026** | **~1492.4 mm** |
 | Moyenne annuelle historique | 1663.2 mm |
-| Écart à la moyenne | **-9.9 %** |
+| Écart à la moyenne | **-10.3 %** |
 
 > Projection = cumul actuel + moyennes des mois restants (fraction restante du mois courant incluse).
 
 ## 🏆 Top 10 villes les plus pluvieuses — France métropolitaine (2026)
 
-> Période : 01/01/2026 → 2026/12/25 · 26 villes comparées
+> Période : 01/01/2026 → 2026/12/26 · 26 villes comparées
 
 | # | Ville | Total (mm) |
 |---|-------|-----------|
@@ -31,7 +31,7 @@
 | 2 | **Morez ⬅️** | **1468.0** |
 | 3 | Saint-Claude | 1455.2 |
 | 4 | Grenoble | 1445.2 |
-| 5 | Brest | 1321.4 |
+| 5 | Brest | 1323.2 |
 | 6 | Pau | 1235.5 |
 | 7 | Montpellier | 1218.8 |
 | 8 | Tarbes | 1143.2 |
@@ -87,7 +87,7 @@
 | Septembre 2026 | 19.6 | 5 | 30 |
 | Octobre 2026 | 171.8 | 20 | 31 |
 | Novembre 2026 | 266.3 | 22 | 30 |
-| Décembre 2026 | 119.1 | 11 | 25 |
+| Décembre 2026 | 119.1 | 11 | 26 |
 
 ## 📊 Bilan hebdomadaire (12 dernières semaines)
 
@@ -110,7 +110,6 @@
 
 | Date | Précipitations (mm) |
 |------|---------------------|
-| 2026-11-26 | 🌦️ 1.3 |
 | 2026-11-27 | ☀️ 0.0 |
 | 2026-11-28 | ☀️ 0.0 |
 | 2026-11-29 | 🌦️ 0.2 |
@@ -140,13 +139,14 @@
 | 2026-12-23 | 🌦️ 2.1 |
 | 2026-12-24 | ☀️ 0.0 |
 | 2026-12-25 | ☀️ 0.0 |
+| 2026-12-26 | ☀️ 0.0 |
 
 ## 📌 Résumé
 
 - **Cette semaine** : 19.7 mm
 - **Ce mois** : 119.1 mm
 - **Total depuis le 01/01/2026** : 1463.3 mm
-- **Nombre de jours mesurés** : 724
+- **Nombre de jours mesurés** : 725
 
 ---
 *Source : [Open-Meteo](https://open-meteo.com/) · [Archive API](https://archive-api.open-meteo.com/)*
