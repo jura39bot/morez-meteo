@@ -1,0 +1,33 @@
+{
+  "fetched_date": "2027-01-01",
+  "start_date": "2027-01-01",
+  "end_date": "2027-01-01",
+  "source": "open-meteo archive (ERA5/IFS) — même fenêtre et même source pour toutes les villes, Morez inclus",
+  "data": {
+    "Brest": 10.8,
+    "Cherbourg": 16.9,
+    "Rennes": 7.4,
+    "Nantes": 11.1,
+    "Rouen": 12.8,
+    "Lille": 10.6,
+    "Grenoble": 15.2,
+    "Chambéry": 22.6,
+    "Pau": 8.6,
+    "Tarbes": 6.5,
+    "Aurillac": 28.0,
+    "Le Puy-en-Velay": 11.0,
+    "Clermont-Ferrand": 19.7,
+    "Strasbourg": 11.0,
+    "Épinal": 15.5,
+    "Besançon": 16.8,
+    "Lons-le-Saunier": 20.3,
+    "Saint-Claude": 22.1,
+    "La Rochelle": 19.4,
+    "Bordeaux": 49.0,
+    "Marseille": 1.6,
+    "Nice": 2.9,
+    "Montpellier": 3.0,
+    "Paris": 8.6,
+    "Lyon": 4.3
+  }
+}
