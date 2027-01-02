@@ -1,6 +1,6 @@
 # 🌧️ Précipitations — Morez, Jura (39)
 
-> Données Open-Meteo · Mise à jour : 2027-01-01
+> Données Open-Meteo · Mise à jour : 2027-01-02
 
 ## 📅 Bilan annuel
 
@@ -8,36 +8,36 @@
 |-------|-----------|
 | 2025 | **1566.3** |
 | 2026 | **1512.5** |
-| 2027 | **15.4** |
+| 2027 | **40.5** |
 
 ### 📈 Projection 2027
 
 | Indicateur | Valeur |
 |-----------|--------|
-| Cumul au 01/01/2027 | **15.4 mm** |
-| Reste à venir, moy. 2019-2026 (jours/mois restants) | 1639.9 mm |
-| **Projection fin 2027** | **~1655.3 mm** |
+| Cumul au 02/01/2027 | **40.5 mm** |
+| Reste à venir, moy. 2019-2026 (jours/mois restants) | 1634.9 mm |
+| **Projection fin 2027** | **~1675.4 mm** |
 | Moyenne annuelle historique | 1644.9 mm |
-| Écart à la moyenne | **+0.6 %** |
+| Écart à la moyenne | **+1.9 %** |
 
 > Projection = cumul actuel + moyennes des mois restants (fraction restante du mois courant incluse).
 
 ## 🏆 Top 10 villes les plus pluvieuses — France métropolitaine (2027)
 
-> Période : 01/01/2027 → 2027/01/01 · 26 villes comparées
+> Période : 01/01/2027 → 2027/01/02 · 26 villes comparées
 
 | # | Ville | Total (mm) |
 |---|-------|-----------|
-| 1 | Bordeaux | 49.0 |
-| 2 | Aurillac | 28.0 |
-| 3 | **Morez ⬅️** | **23.3** |
-| 4 | Chambéry | 22.6 |
-| 5 | Saint-Claude | 22.1 |
-| 6 | Lons-le-Saunier | 20.3 |
-| 7 | Clermont-Ferrand | 19.7 |
-| 8 | La Rochelle | 19.4 |
-| 9 | Cherbourg | 16.9 |
-| 10 | Besançon | 16.8 |
+| 1 | Bordeaux | 107.5 |
+| 2 | Aurillac | 66.4 |
+| 3 | Chambéry | 43.4 |
+| 4 | Grenoble | 37.2 |
+| 5 | Clermont-Ferrand | 36.7 |
+| 6 | **Morez ⬅️** | **34.5** |
+| 7 | Saint-Claude | 32.6 |
+| 8 | La Rochelle | 32.6 |
+| 9 | Le Puy-en-Velay | 31.0 |
+| 10 | Pau | 30.7 |
 
 > ℹ️ Classement calculé sur la **même fenêtre et la même source** (API archive Open-Meteo) pour toutes les villes, Morez inclus.
 > Le **cumul officiel** de Morez est celui du bilan annuel (station locale) ; celui du classement vient de l'archive ERA5/IFS — écart de quelques mm possible.
@@ -89,7 +89,7 @@
 | Octobre 2026 | 171.8 | 20 | 31 |
 | Novembre 2026 | 266.3 | 22 | 30 |
 | Décembre 2026 | 168.3 | 16 | 31 |
-| Janvier 2027 | 15.4 | 1 | 1 |
+| Janvier 2027 | 40.5 | 2 | 2 |
 
 ## 📊 Bilan hebdomadaire (12 dernières semaines)
 
@@ -106,13 +106,12 @@
 | 2026-W50 | 07/12 → 13/12/2026 | 68.5 |
 | 2026-W51 | 14/12 → 20/12/2026 | 30.9 |
 | 2026-W52 | 21/12 → 27/12/2026 | 26.7 |
-| 2026-W53 | 28/12 → 03/01/2027 | 57.6 |
+| 2026-W53 | 28/12 → 03/01/2027 | 82.7 |
 
 ## 🗓️ Détail — 30 derniers jours
 
 | Date | Précipitations (mm) |
 |------|---------------------|
-| 2026-12-03 | ☀️ 0.0 |
 | 2026-12-04 | ☀️ 0.0 |
 | 2026-12-05 | ☀️ 0.0 |
 | 2026-12-06 | ☀️ 0.0 |
@@ -141,14 +140,15 @@
 | 2026-12-29 | 🌦️ 0.6 |
 | 2026-12-30 | 🌦️ 1.6 |
 | 2026-12-31 | 🌧️ 34.1 |
-| 2027-01-01 | 🌧️ 15.4 |
+| 2027-01-01 | 🌧️ 21.3 |
+| 2027-01-02 | 🌧️ 19.2 |
 
 ## 📌 Résumé
 
-- **Cette semaine** : 57.6 mm
-- **Ce mois** : 15.4 mm
-- **Total depuis le 01/01/2027** : 15.4 mm
-- **Nombre de jours mesurés** : 731
+- **Cette semaine** : 82.7 mm
+- **Ce mois** : 40.5 mm
+- **Total depuis le 01/01/2027** : 40.5 mm
+- **Nombre de jours mesurés** : 732
 
 ---
 *Source : [Open-Meteo](https://open-meteo.com/) · [Archive API](https://archive-api.open-meteo.com/)*
